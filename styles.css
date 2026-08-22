@@ -769,6 +769,33 @@ ul { list-style: none; }
   padding-top: 24px;
   text-align: center;
   font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.footer-credits {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.82rem;
+}
+.footer-credits a {
+  color: var(--orange-pastel);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(244, 162, 97, 0.12);
+  border: 1px solid rgba(244, 162, 97, 0.25);
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+}
+.footer-credits a:hover {
+  color: #ffffff;
+  background: var(--orange-pastel);
+  border-color: var(--orange-pastel);
+  box-shadow: 0 4px 12px rgba(244, 162, 97, 0.35);
+  transform: translateY(-2px);
 }
 .whatsapp-float {
   position: fixed;
